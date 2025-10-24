@@ -1,0 +1,13 @@
+data_dir: "../data"
+oltp_db: "../data/oltp.db"
+olap_db: "../data/olap.db"
+
+stream:
+  topic: "topic_payment_events"
+  max_batch: 100
+  loops: 5
+  sleep_seconds: 0.3
+
+ml_thresholds:
+  decline: 0.90
+  review: 0.70

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.*
+
+# VS Code / Jupyter
+.vscode/
+.ipynb_checkpoints/
+*.ipynb~*
+
+# Data & artifacts (don’t commit local databases or large outputs)
+data/
+!data/.gitkeep
+*.db
+*.sqlite
+*.parquet
+*.csv
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Slides / binaries (use Git LFS or external link if big)
+slides/*.mp4
+slides/*.mov
+
+# Local pipeline configs (keep real YAML local)
+pipelines/etl_config.yaml
+pipelines/*.local.yaml
